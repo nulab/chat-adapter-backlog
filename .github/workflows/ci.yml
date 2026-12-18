@@ -30,7 +30,7 @@ jobs:
       # from `devEngines.runtime` and pnpm from `packageManager`, so neither is
       # written down anywhere else. The install is its own step, not
       # setup-vp's, to say `--frozen-lockfile`.
-      - uses: voidzero-dev/setup-vp@cab1ab9eaff52d4857875f4f2c016e36af8f2c76 # v1.22.0
+      - uses: voidzero-dev/setup-vp@18364cd6654b7cbd8e66ce9e864c858e19681f28 # v1.23.1
         with:
           run-install: false
 
@@ -64,7 +64,7 @@ jobs:
       # provisions that Node; pnpm no longer links a second one beside it
       # (`runtimeOnFail: ignore` in pnpm-workspace.yaml). The `vp` version is
       # the one the `check` job explains.
-      - uses: voidzero-dev/setup-vp@cab1ab9eaff52d4857875f4f2c016e36af8f2c76 # v1.22.0
+      - uses: voidzero-dev/setup-vp@18364cd6654b7cbd8e66ce9e864c858e19681f28 # v1.23.1
         with:
           node-version: ${{ matrix.node }}
           run-install: false
